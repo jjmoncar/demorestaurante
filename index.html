@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arepa & Co - Sabor Venezolano</title>
+    <meta name="description" content="Descubra a fusão perfeita entre a tradição culinária da Venezuela e a hospitalidade calorosa do Brasil.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 22H5.5L12 9L18.5 22H22L12 2Z" fill="var(--primary)"/>
+                    <path d="M12 14L8.5 21H15.5L12 14Z" fill="var(--primary)"/>
+                </svg>
+                <span>AREPA & CO</span>
+            </a>
+            
+            <div class="header-right">
+                <div class="lang-switcher">
+                    <button id="lang-pt" class="lang-btn active" onclick="setLanguage('pt-br')">PT</button>
+                    <span class="lang-divider">|</span>
+                    <button id="lang-es" class="lang-btn" onclick="setLanguage('es')">ES</button>
+                </div>
+                
+                <button class="mobile-menu-btn" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#menu" class="active" data-i18n="nav_menu">Menu</a></li>
+                        <li><a href="#sobre" data-i18n="nav_sobre">Sobre nós</a></li>
+                        <li><a href="#catering" data-i18n="nav_catering">Catering</a></li>
+                        <li><a href="#contato" data-i18n="nav_contato">Contato</a></li>
+                    </ul>
+                </nav>
+                <a href="#pedir" class="btn btn-primary d-none-mobile" data-i18n="btn_pedir">Pedir Agora</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <span class="badge" data-i18n="hero_badge">ESPECIAL DE FIM DE SEMANA</span>
+            <h1 data-i18n="hero_title">Sabor Venezolano no<br>Coração de Curitiba</h1>
+            <p data-i18n="hero_desc">Descubra a fusão perfeita entre a tradição culinária da Venezuela e a hospitalidade calorosa do Brasil.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary" data-i18n="btn_explorar">Explorar Cardápio</a>
+                <a href="#reserva" class="btn btn-outline" data-i18n="btn_reservar">Reservar Mesa</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9L12 15L18 9"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Cardápio Completo -->
+    <section id="menu" class="menu section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="menu_title">Nosso Cardápio</h2>
+                <p data-i18n="menu_subtitle">Os pratos mais autênticos, feitos com amor e ingredientes frescos para sua família.</p>
+            </div>
+            
+            <!-- Categoria: Entradas -->
+            <h3 class="category-title" data-i18n="cat_entradas">Entradas e Petiscos</h3>
+            <div class="cards-grid mb-4">
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/tequenos.png" alt="Tequeños" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h4 data-i18n="tequenos_title">Tequeños</h4>
+                            <span class="price">R$ 28</span>
+                        </div>
+                        <p data-i18n="tequenos_desc">Os famosos dedinhos de queijo frito venezuelanos. Acompanha nosso molho verde especial (guasacaca).</p>
+                        <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/empanadas.png" alt="Empanadas" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h4 data-i18n="empanadas_title">Empanadas de Carne</h4>
+                            <span class="price">R$ 15</span>
+                        </div>
+                        <p data-i18n="empanadas_desc">Pastéis de massa de milho crocante, recheados com carne moída temperada ao estilo venezuelano.</p>
+                        <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Categoria: Principais -->
+            <h3 class="category-title" data-i18n="cat_principais">Pratos Principais</h3>
+            <div class="cards-grid mb-4">
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/arepa-pabellon.png" alt="Arepa Pabellón" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h4 data-i18n="arepa_title">Arepa Pabellón</h4>
+                            <span class="price">R$ 38</span>
+                        </div>
+                        <p data-i18n="arepa_desc">A mais tradicional com carne desfiada, feijão preto, queijo branco, banana da terra frita e manteiga.</p>
+                        <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/cachapa.png" alt="Cachapa de Queijo" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h4 data-i18n="cachapa_title">Cachapa de Queijo</h4>
+                            <span class="price">R$ 42</span>
+                        </div>
+                        <p data-i18n="cachapa_desc">Massa de milho verde doce, recheada generosamente com queijo de mão derretido, servida com manteiga.</p>
+                        <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/pabellon-criollo.png" alt="Pabellón Criollo" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h4 data-i18n="pabellon_title">Pabellón Criollo</h4>
+                            <span class="price">R$ 55</span>
+                        </div>
+                        <p data-i18n="pabellon_desc">O prato nacional da Venezuela: arroz branco, feijão preto, carne desfiada e fatias de banana da terra frita.</p>
+                        <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Categoria: Bebidas -->
+            <h3 class="category-title" data-i18n="cat_bebidas">Bebidas Tradicionais</h3>
+            <div class="cards-grid">
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/papelon.png" alt="Papelón com Limão" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h4 data-i18n="papelon_title">Papelón com Limão</h4>
+                            <span class="price">R$ 12</span>
+                        </div>
+                        <p data-i18n="papelon_desc">Bebida refrescante feita com rapadura (papelón), suco de limão fresco e muito gelo.</p>
+                        <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nossa História -->
+    <section id="sobre" class="history section">
+        <div class="container history-container">
+            <div class="history-image">
+                <img src="images/history.png" alt="Fundadores" loading="lazy">
+                <div class="experience-badge">
+                    <strong data-i18n="history_badge_exp">10+ Anos</strong>
+                    <span data-i18n="history_badge_sub">de experiência e paixão</span>
+                </div>
+            </div>
+            <div class="history-content">
+                <h2 data-i18n="history_title">Nossa História: Uma Fusão de Amor</h2>
+                <p data-i18n="history_p1">A Arepa & Co nasceu do desejo de compartilhar a riqueza de sabores venezuelanos com a hospitalidade brasileira. Nossa história é uma jornada de amor, paixão e muita dedicação.</p>
+                <p data-i18n="history_p2">Chegamos a Curitiba com um sonho na mala e as receitas da nossa avó. Começamos pequenos, mas com muito trabalho e carinho, conquistamos o paladar dos curitibanos e nos tornamos uma família.</p>
+                
+                <div class="quote-box">
+                    <div class="quote-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"/>
+                        </svg>
+                    </div>
+                    <div class="quote-text">
+                        <strong>Isabella & Roberto</strong>
+                        <span data-i18n="history_founder">Fundadores, Arepa & Co</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catering -->
+    <section id="catering" class="catering section bg-pattern">
+        <div class="container catering-container">
+            <div class="catering-content">
+                <h2 data-i18n="catering_title">Catering para Eventos</h2>
+                <p class="subtitle" data-i18n="catering_subtitle">Leve o verdadeiro sabor venezuelano para sua celebração.</p>
+                <p data-i18n="catering_p1">Transforme seu evento em uma experiência inesquecível. Oferecemos serviços completos de catering para casamentos, festas de aniversário, confraternizações e eventos corporativos.</p>
+                <p data-i18n="catering_p2">Montamos estandes personalizados de arepas, mesas de frios com tequeños e empanadas, adaptando nosso cardápio ao tamanho e estilo do seu evento.</p>
+                <a href="#contato" class="btn btn-primary mt-3" data-i18n="btn_orcamento">Solicitar Orçamento</a>
+            </div>
+            <div class="catering-image">
+                <img src="images/catering.png" alt="Catering services" class="img-rounded shadow">
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="testimonials section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="test_title">O que dizem nossos clientes</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="test_1">"Sabor autêntico e inesquecível. A arepa pabellón é espetacular! O ambiente é super acolhedor e o atendimento nota dez."</p>
+                    <div class="author">
+                        <div class="avatar">SM</div>
+                        <div class="author-info">
+                            <strong>Sarah Müller</strong>
+                            <span>Curitiba, PR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="test_2">"Maravilhoso! As cachapas são divinas e o queijo é super fresco. Me senti na Venezuela por algumas horas. Vou voltar com certeza."</p>
+                    <div class="author">
+                        <div class="avatar">PF</div>
+                        <div class="author-info">
+                            <strong>Paulo Freitas</strong>
+                            <span>Curitiba, PR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="test_3">"A primeira vez que provei comida venezuelana e fiquei fã! O Pabellón Criollo é muito bem servido e saboroso. Fantástico!"</p>
+                    <div class="author">
+                        <div class="avatar">JB</div>
+                        <div class="author-info">
+                            <strong>Juliana Batista</strong>
+                            <span>Curitiba, PR</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reserva e Contato (Two cols) -->
+    <section id="contato" class="contact section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h2 data-i18n="contact_title">Entre em Contato</h2>
+                <p data-i18n="contact_subtitle">Estamos prontos para atender você. Faça uma reserva ou tire suas dúvidas.</p>
+                
+                <div class="info-blocks mt-4">
+                    <h3 data-i18n="contact_info_title">Nossos Canais</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div>
+                            <strong data-i18n="contact_phone_label">Telefone / WhatsApp</strong>
+                            <span>+55 (41) 99999-9999</span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </div>
+                        <div>
+                            <strong data-i18n="contact_email_label">E-mail</strong>
+                            <span>contato@arepaco.com.br</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reservation-form-wrapper">
+                <form class="reservation-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nome" data-i18n="form_name">Nome Completo</label>
+                        <input type="text" id="nome" placeholder="Seu nome" data-i18n-placeholder="form_name_ph" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" data-i18n="form_email">E-mail</label>
+                        <input type="email" id="email" placeholder="seu@email.com" data-i18n-placeholder="form_email_ph" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="assunto" data-i18n="form_subject">Assunto</label>
+                        <select id="assunto" required>
+                            <option value="reserva" data-i18n="btn_reservar">Reservar Mesa</option>
+                            <option value="catering" data-i18n="btn_orcamento">Solicitar Orçamento Catering</option>
+                            <option value="outro" data-i18n="nav_contato">Contato Geral</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem" data-i18n="form_message">Mensagem</label>
+                        <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..." data-i18n-placeholder="form_message_ph" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 22H5.5L12 9L18.5 22H22L12 2Z" fill="var(--primary)"/>
+                            <path d="M12 14L8.5 21H15.5L12 14Z" fill="var(--primary)"/>
+                        </svg>
+                        <span>AREPA & CO</span>
+                    </a>
+                    <p data-i18n="footer_desc">Sabor autêntico e ingredientes frescos para a verdadeira experiência da culinária venezuelana.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footer_links_title">Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#menu" data-i18n="footer_link_1">Menu e Cardápio</a></li>
+                        <li><a href="#sobre" data-i18n="footer_link_2">Nossa História</a></li>
+                        <li><a href="#catering" data-i18n="footer_link_3">Catering e Eventos</a></li>
+                        <li><a href="#contato" data-i18n="footer_link_4">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-hours">
+                    <h4 data-i18n="footer_hours_title">Horário de Funcionamento</h4>
+                    <ul>
+                        <li><span data-i18n="footer_days_1">Seg - Qui</span><span>18:00 - 23:00</span></li>
+                        <li><span data-i18n="footer_days_2">Sex - Sáb</span><span>12:00 - 00:00</span></li>
+                        <li><span data-i18n="footer_days_3">Domingo</span><span>12:00 - 22:00</span></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-address">
+                    <h4 data-i18n="footer_address_title">Onde Estamos</h4>
+                    <p class="address-line">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Rua das Araucárias, 1234<br>Batel, Curitiba, PR - 80240-000
+                    </p>
+                    <div class="map-container" style="width: 100%; height: 120px; border-radius: var(--radius-sm); overflow: hidden;">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Rua+das+Araucárias,+Batel,+Curitiba&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            frameborder="0" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            aria-hidden="false" 
+                            tabindex="0">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">&copy; 2026 Arepa & Co. Todos os direitos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
