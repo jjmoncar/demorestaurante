@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
             const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
+            if (targetId === '#' || targetId === '#pedir') return;
             
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
@@ -81,6 +81,38 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // Modal Pedir Online (Cardápio em Construção)
+    const constructionModal = document.getElementById('construction-modal');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+    const pedirButtons = document.querySelectorAll('a[href="#pedir"]');
+
+    if (pedirButtons.length > 0 && constructionModal) {
+        pedirButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                constructionModal.classList.add('active');
+            });
+        });
+
+        if (closeModalBtn) {
+            closeModalBtn.addEventListener('click', () => {
+                constructionModal.classList.remove('active');
+            });
+        }
+
+        constructionModal.addEventListener('click', (e) => {
+            if (e.target === constructionModal) {
+                constructionModal.classList.remove('active');
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && constructionModal.classList.contains('active')) {
+                constructionModal.classList.remove('active');
+            }
+        });
+    }
 });
 
 // i18n logic

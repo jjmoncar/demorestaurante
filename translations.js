@@ -17,6 +17,9 @@ const translations = {
         // Menu (Cardápio)
         'menu_title': 'Nosso Cardápio',
         'menu_subtitle': 'Os pratos mais autênticos, feitos com amor e ingredientes frescos para sua família.',
+        'msg_construction_title': 'Cardápio Online',
+        'msg_construction': 'Cardápio online em construção',
+        'btn_ok': 'Entendido',
         
         'cat_principais': 'Pratos Principais',
         'arepa_title': 'Arepa Pabellón',
@@ -105,6 +108,9 @@ const translations = {
         // Menu (Cardápio)
         'menu_title': 'Nuestro Menú',
         'menu_subtitle': 'Los platos más auténticos, hechos con amor e ingredientes frescos para tu familia.',
+        'msg_construction_title': 'Menú Online',
+        'msg_construction': 'Menú online en construcción',
+        'btn_ok': 'Entendido',
         
         'cat_principais': 'Platos Principales',
         'arepa_title': 'Arepa Pabellón',
