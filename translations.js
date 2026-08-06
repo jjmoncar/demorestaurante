@@ -9,7 +9,7 @@ const translations = {
 
         // Hero
         'hero_badge': 'ESPECIAL DE FIM DE SEMANA',
-        'hero_title': 'Sabor Venezolano no<br>Coração de Curitiba',
+        'hero_title': 'Sabor Venezolano no<br>Coração de Fazenda Rio Grande',
         'hero_desc': 'Descubra a fusão perfeita entre a tradição culinária da Venezuela e a hospitalidade calorosa do Brasil.',
         'btn_explorar': 'Explorar Cardápio',
         'btn_reservar': 'Reservar Mesa',
@@ -100,7 +100,7 @@ const translations = {
 
         // Hero
         'hero_badge': 'ESPECIAL DE FIN DE SEMANA',
-        'hero_title': 'Sabor Venezolano en el<br>Corazón de Curitiba',
+        'hero_title': 'Sabor Venezolano en el<br>Corazón de Fazenda Rio Grande',
         'hero_desc': 'Descubre la fusión perfecta entre la tradición culinaria de Venezuela y la cálida hospitalidad de Brasil.',
         'btn_explorar': 'Explorar Menú',
         'btn_reservar': 'Reservar Mesa',
