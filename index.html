@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Con Sabor Venezolano</title>
-    <meta name="description" content="Descubra a fusão perfeita entre a tradição culinária da Venezuela e a hospitalidade calorosa do Brasil.">
+    <meta name="description"
+        content="Descubra a fusão perfeita entre a tradição culinária da Venezuela e a hospitalidade calorosa do Brasil.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
     <!-- Header -->
@@ -17,25 +22,25 @@
         <div class="container header-container">
             <a href="#" class="logo">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M12 2L2 22H5.5L12 9L18.5 22H22L12 2Z" fill="var(--primary)"/>
-                    <path d="M12 14L8.5 21H15.5L12 14Z" fill="var(--primary)"/>
+                    <path d="M12 2L2 22H5.5L12 9L18.5 22H22L12 2Z" fill="var(--primary)" />
+                    <path d="M12 14L8.5 21H15.5L12 14Z" fill="var(--primary)" />
                 </svg>
                 <span>Con Sabor Venezolano</span>
             </a>
-            
+
             <div class="header-right">
                 <div class="lang-switcher">
                     <button id="lang-pt" class="lang-btn active" onclick="setLanguage('pt-br')">PT</button>
                     <span class="lang-divider">|</span>
                     <button id="lang-es" class="lang-btn" onclick="setLanguage('es')">ES</button>
                 </div>
-                
+
                 <button class="mobile-menu-btn" aria-label="Abrir menu">
                     <span></span>
                     <span></span>
                     <span></span>
                 </button>
-                
+
                 <nav class="nav-menu">
                     <ul>
                         <li><a href="#menu" class="active" data-i18n="nav_menu">Menu</a></li>
@@ -54,7 +59,8 @@
         <div class="container hero-content">
             <span class="badge" data-i18n="hero_badge">ESPECIAL DE FIM DE SEMANA</span>
             <h1 data-i18n="hero_title">Sabor Venezolano no<br>Coração de Curitiba</h1>
-            <p data-i18n="hero_desc">Descubra a fusão perfeita entre a tradição culinária da Venezuela e a hospitalidade calorosa do Brasil.</p>
+            <p data-i18n="hero_desc">Descubra a fusão perfeita entre a tradição culinária da Venezuela e a hospitalidade
+                calorosa do Brasil.</p>
             <div class="hero-actions">
                 <a href="#menu" class="btn btn-primary" data-i18n="btn_explorar">Explorar Cardápio</a>
                 <a href="#reserva" class="btn btn-outline" data-i18n="btn_reservar">Reservar Mesa</a>
@@ -72,9 +78,10 @@
         <div class="container">
             <div class="section-header">
                 <h2 data-i18n="menu_title">Nosso Cardápio</h2>
-                <p data-i18n="menu_subtitle">Os pratos mais autênticos, feitos com amor e ingredientes frescos para sua família.</p>
+                <p data-i18n="menu_subtitle">Os pratos mais autênticos, feitos com amor e ingredientes frescos para sua
+                    família.</p>
             </div>
-            
+
             <!-- Categoria: Entradas -->
             <h3 class="category-title" data-i18n="cat_entradas">Entradas e Petiscos</h3>
             <div class="cards-grid mb-4">
@@ -87,7 +94,8 @@
                             <h4 data-i18n="tequenos_title">Tequeños</h4>
                             <span class="price">R$ 28</span>
                         </div>
-                        <p data-i18n="tequenos_desc">Os famosos dedinhos de queijo frito venezuelanos. Acompanha nosso molho verde especial (guasacaca).</p>
+                        <p data-i18n="tequenos_desc">Os famosos dedinhos de queijo frito venezuelanos. Acompanha nosso
+                            molho verde especial (guasacaca).</p>
                         <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
                     </div>
                 </article>
@@ -101,7 +109,8 @@
                             <h4 data-i18n="empanadas_title">Empanadas de Carne</h4>
                             <span class="price">R$ 15</span>
                         </div>
-                        <p data-i18n="empanadas_desc">Pastéis de massa de milho crocante, recheados com carne moída temperada ao estilo venezuelano.</p>
+                        <p data-i18n="empanadas_desc">Pastéis de massa de milho crocante, recheados com carne moída
+                            temperada ao estilo venezuelano.</p>
                         <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
                     </div>
                 </article>
@@ -119,7 +128,8 @@
                             <h4 data-i18n="arepa_title">Arepa Pabellón</h4>
                             <span class="price">R$ 38</span>
                         </div>
-                        <p data-i18n="arepa_desc">A mais tradicional com carne desfiada, feijão preto, queijo branco, banana da terra frita e manteiga.</p>
+                        <p data-i18n="arepa_desc">A mais tradicional com carne desfiada, feijão preto, queijo branco,
+                            banana da terra frita e manteiga.</p>
                         <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
                     </div>
                 </article>
@@ -133,7 +143,8 @@
                             <h4 data-i18n="cachapa_title">Cachapa de Queijo</h4>
                             <span class="price">R$ 42</span>
                         </div>
-                        <p data-i18n="cachapa_desc">Massa de milho verde doce, recheada generosamente com queijo de mão derretido, servida com manteiga.</p>
+                        <p data-i18n="cachapa_desc">Massa de milho verde doce, recheada generosamente com queijo de mão
+                            derretido, servida com manteiga.</p>
                         <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
                     </div>
                 </article>
@@ -147,7 +158,8 @@
                             <h4 data-i18n="pabellon_title">Pabellón Criollo</h4>
                             <span class="price">R$ 55</span>
                         </div>
-                        <p data-i18n="pabellon_desc">O prato nacional da Venezuela: arroz branco, feijão preto, carne desfiada e fatias de banana da terra frita.</p>
+                        <p data-i18n="pabellon_desc">O prato nacional da Venezuela: arroz branco, feijão preto, carne
+                            desfiada e fatias de banana da terra frita.</p>
                         <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
                     </div>
                 </article>
@@ -165,7 +177,8 @@
                             <h4 data-i18n="papelon_title">Papelón com Limão</h4>
                             <span class="price">R$ 12</span>
                         </div>
-                        <p data-i18n="papelon_desc">Bebida refrescante feita com rapadura (papelón), suco de limão fresco e muito gelo.</p>
+                        <p data-i18n="papelon_desc">Bebida refrescante feita com rapadura (papelón), suco de limão
+                            fresco e muito gelo.</p>
                         <a href="#pedir" class="btn-text"><span data-i18n="btn_pedir">Pedir Agora</span> &rarr;</a>
                     </div>
                 </article>
@@ -185,13 +198,19 @@
             </div>
             <div class="history-content">
                 <h2 data-i18n="history_title">Nossa História: Uma Fusão de Amor</h2>
-                <p data-i18n="history_p1">A Arepa & Co nasceu do desejo de compartilhar a riqueza de sabores venezuelanos com a hospitalidade brasileira. Nossa história é uma jornada de amor, paixão e muita dedicação.</p>
-                <p data-i18n="history_p2">Chegamos a Curitiba com um sonho na mala e as receitas da nossa avó. Começamos pequenos, mas com muito trabalho e carinho, conquistamos o paladar dos curitibanos e nos tornamos uma família.</p>
-                
+                <p data-i18n="history_p1">A Arepa & Co nasceu do desejo de compartilhar a riqueza de sabores
+                    venezuelanos com a hospitalidade brasileira. Nossa história é uma jornada de amor, paixão e muita
+                    dedicação.</p>
+                <p data-i18n="history_p2">Chegamos a Curitiba com um sonho na mala e as receitas da nossa avó. Começamos
+                    pequenos, mas com muito trabalho e carinho, conquistamos o paladar dos curitibanos e nos tornamos
+                    uma família.</p>
+
                 <div class="quote-box">
                     <div class="quote-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"/>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--primary)"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z" />
                         </svg>
                     </div>
                     <div class="quote-text">
@@ -208,9 +227,13 @@
         <div class="container catering-container">
             <div class="catering-content">
                 <h2 data-i18n="catering_title">Catering para Eventos</h2>
-                <p class="subtitle" data-i18n="catering_subtitle">Leve o verdadeiro sabor venezuelano para sua celebração.</p>
-                <p data-i18n="catering_p1">Transforme seu evento em uma experiência inesquecível. Oferecemos serviços completos de catering para casamentos, festas de aniversário, confraternizações e eventos corporativos.</p>
-                <p data-i18n="catering_p2">Montamos estandes personalizados de arepas, mesas de frios com tequeños e empanadas, adaptando nosso cardápio ao tamanho e estilo do seu evento.</p>
+                <p class="subtitle" data-i18n="catering_subtitle">Leve o verdadeiro sabor venezuelano para sua
+                    celebração.</p>
+                <p data-i18n="catering_p1">Transforme seu evento em uma experiência inesquecível. Oferecemos serviços
+                    completos de catering para casamentos, festas de aniversário, confraternizações e eventos
+                    corporativos.</p>
+                <p data-i18n="catering_p2">Montamos estandes personalizados de arepas, mesas de frios com tequeños e
+                    empanadas, adaptando nosso cardápio ao tamanho e estilo do seu evento.</p>
                 <a href="#contato" class="btn btn-primary mt-3" data-i18n="btn_orcamento">Solicitar Orçamento</a>
             </div>
             <div class="catering-image">
@@ -225,11 +248,12 @@
             <div class="section-header">
                 <h2 data-i18n="test_title">O que dizem nossos clientes</h2>
             </div>
-            
+
             <div class="testimonials-grid">
                 <div class="testimonial-card">
                     <div class="stars">★★★★★</div>
-                    <p data-i18n="test_1">"Sabor autêntico e inesquecível. A arepa pabellón é espetacular! O ambiente é super acolhedor e o atendimento nota dez."</p>
+                    <p data-i18n="test_1">"Sabor autêntico e inesquecível. A arepa pabellón é espetacular! O ambiente é
+                        super acolhedor e o atendimento nota dez."</p>
                     <div class="author">
                         <div class="avatar">SM</div>
                         <div class="author-info">
@@ -241,7 +265,8 @@
 
                 <div class="testimonial-card">
                     <div class="stars">★★★★★</div>
-                    <p data-i18n="test_2">"Maravilhoso! As cachapas são divinas e o queijo é super fresco. Me senti na Venezuela por algumas horas. Vou voltar com certeza."</p>
+                    <p data-i18n="test_2">"Maravilhoso! As cachapas são divinas e o queijo é super fresco. Me senti na
+                        Venezuela por algumas horas. Vou voltar com certeza."</p>
                     <div class="author">
                         <div class="avatar">PF</div>
                         <div class="author-info">
@@ -253,7 +278,8 @@
 
                 <div class="testimonial-card">
                     <div class="stars">★★★★★</div>
-                    <p data-i18n="test_3">"A primeira vez que provei comida venezuelana e fiquei fã! O Pabellón Criollo é muito bem servido e saboroso. Fantástico!"</p>
+                    <p data-i18n="test_3">"A primeira vez que provei comida venezuelana e fiquei fã! O Pabellón Criollo
+                        é muito bem servido e saboroso. Fantástico!"</p>
                     <div class="author">
                         <div class="avatar">JB</div>
                         <div class="author-info">
@@ -271,24 +297,35 @@
         <div class="container contact-grid">
             <div class="contact-info">
                 <h2 data-i18n="contact_title">Entre em Contato</h2>
-                <p data-i18n="contact_subtitle">Estamos prontos para atender você. Faça uma reserva ou tire suas dúvidas.</p>
-                
+                <p data-i18n="contact_subtitle">Estamos prontos para atender você. Faça uma reserva ou tire suas
+                    dúvidas.</p>
+
                 <div class="info-blocks mt-4">
                     <h3 data-i18n="contact_info_title">Nossos Canais</h3>
-                    
+
                     <div class="info-item">
                         <div class="info-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
                         </div>
                         <div>
                             <strong data-i18n="contact_phone_label">Telefone / WhatsApp</strong>
-                            <span>+55 (41) 99999-9999</span>
+                            <span>+55 (41) 9647-2068</span>
                         </div>
                     </div>
 
                     <div class="info-item">
                         <div class="info-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
                         </div>
                         <div>
                             <strong data-i18n="contact_email_label">E-mail</strong>
@@ -297,17 +334,19 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="reservation-form-wrapper">
                 <form class="reservation-form" id="contactForm">
                     <div class="form-group">
                         <label for="nome" data-i18n="form_name">Nome Completo</label>
-                        <input type="text" id="nome" placeholder="Seu nome" data-i18n-placeholder="form_name_ph" required>
+                        <input type="text" id="nome" placeholder="Seu nome" data-i18n-placeholder="form_name_ph"
+                            required>
                     </div>
-                    
+
                     <div class="form-group">
                         <label for="email" data-i18n="form_email">E-mail</label>
-                        <input type="email" id="email" placeholder="seu@email.com" data-i18n-placeholder="form_email_ph" required>
+                        <input type="email" id="email" placeholder="seu@email.com" data-i18n-placeholder="form_email_ph"
+                            required>
                     </div>
 
                     <div class="form-group">
@@ -321,10 +360,12 @@
 
                     <div class="form-group">
                         <label for="mensagem" data-i18n="form_message">Mensagem</label>
-                        <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..." data-i18n-placeholder="form_message_ph" required></textarea>
+                        <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..."
+                            data-i18n-placeholder="form_message_ph" required></textarea>
                     </div>
-                    
-                    <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_enviar">Enviar Mensagem</button>
+
+                    <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_enviar">Enviar
+                        Mensagem</button>
                 </form>
             </div>
         </div>
@@ -337,19 +378,33 @@
                 <div class="footer-brand">
                     <a href="#" class="logo footer-logo">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2L2 22H5.5L12 9L18.5 22H22L12 2Z" fill="var(--primary)"/>
-                            <path d="M12 14L8.5 21H15.5L12 14Z" fill="var(--primary)"/>
+                            <path d="M12 2L2 22H5.5L12 9L18.5 22H22L12 2Z" fill="var(--primary)" />
+                            <path d="M12 14L8.5 21H15.5L12 14Z" fill="var(--primary)" />
                         </svg>
                         <span>AREPA & CO</span>
                     </a>
-                    <p data-i18n="footer_desc">Sabor autêntico e ingredientes frescos para a verdadeira experiência da culinária venezuelana.</p>
+                    <p data-i18n="footer_desc">Sabor autêntico e ingredientes frescos para a verdadeira experiência da
+                        culinária venezuelana.</p>
                     <div class="social-links">
-                        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-                        <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
-                        <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg></a>
+                        <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg></a>
+                        <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg></a>
                     </div>
                 </div>
-                
+
                 <div class="footer-links">
                     <h4 data-i18n="footer_links_title">Links Rápidos</h4>
                     <ul>
@@ -358,7 +413,7 @@
                         <li><a href="#contato" data-i18n="footer_link_4">Contato</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-hours">
                     <h4 data-i18n="footer_hours_title">Horário de Funcionamento</h4>
                     <ul>
@@ -367,30 +422,30 @@
                         <li><span data-i18n="footer_days_3">Domingo</span><span>12:00 - 22:00</span></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-address">
                     <h4 data-i18n="footer_address_title">Onde Estamos</h4>
                     <p class="address-line">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        Rua das Araucárias, 1234<br>Batel, Curitiba, PR - 80240-000
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        Avenida Paineiras, 743<br>Eucaliptos, Fazenda Rio Grande, PR - 83820-596
                     </p>
-                    <div class="map-container" style="width: 100%; height: 120px; border-radius: var(--radius-sm); overflow: hidden;">
-                        <iframe 
-                            src="https://maps.google.com/maps?q=Rua+das+Araucárias,+Batel,+Curitiba&t=&z=14&ie=UTF8&iwloc=&output=embed" 
-                            width="100%" 
-                            height="100%" 
-                            frameborder="0" 
-                            style="border:0;" 
-                            allowfullscreen="" 
-                            aria-hidden="false" 
-                            tabindex="0">
+                    <div class="map-container"
+                        style="width: 100%; height: 120px; border-radius: var(--radius-sm); overflow: hidden;">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Avenida+Paineiras,+743+Eucaliptos+Fazenda+Rio+Grande+PR&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen=""
+                            aria-hidden="false" tabindex="0">
                         </iframe>
                     </div>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
-                <p data-i18n="footer_rights">&copy; 2026 Arepa & Co. Todos os direitos reservados.</p>
+                <p data-i18n="footer_rights">&copy; 2026 Restaurante Nova Terra. Todos os direitos reservados.</p>
                 <div class="footer-legal">
                     <a href="#">Privacy Policy</a>
                     <a href="#">Terms of Service</a>
@@ -400,9 +455,11 @@
     </footer>
 
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/5541999999999" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contato por WhatsApp">
+    <a href="https://wa.me/554196472068" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
+        aria-label="Contato por WhatsApp">
         <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="#fff">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
         </svg>
     </a>
 
@@ -410,8 +467,11 @@
     <div id="construction-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-card">
             <div class="modal-icon">
-                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                    </path>
                 </svg>
             </div>
             <h3 id="modal-title" data-i18n="msg_construction_title">Cardápio Online</h3>
@@ -423,4 +483,5 @@
     <script src="translations.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
