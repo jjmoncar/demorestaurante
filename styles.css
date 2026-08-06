@@ -169,8 +169,32 @@ img {
     color: var(--bg-white);
     font-family: var(--font-heading);
     font-weight: 700;
-    font-size: 1.25rem;
-    letter-spacing: 1px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.logo-img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.logo:hover .logo-img {
+    transform: scale(1.06);
+}
+
+@media (min-width: 768px) {
+    .logo {
+        font-size: 1.25rem;
+    }
+    .logo-img {
+        width: 52px;
+        height: 52px;
+    }
 }
 
 .nav-menu ul {
